@@ -24,15 +24,6 @@
 
   var P = [
     {
-      n: 'MyWorkSpace – Tadika Al Faqeh Kidz',
-      tag: 'Management System · PWA',
-      k: 'pwa',
-      t: 1,
-      u: 'https://myworkspace.site/',
-      ms: 'Platform pengurusan tadika berbentuk PWA untuk perancangan pembelajaran, pemantauan yuran, dan notifikasi pintar.',
-      en: 'A kindergarten management PWA for learning planning, fee tracking, and push notifications optimized for mobile.'
-    },
-    {
       n: 'Lumina Mind & Wellness',
       tag: 'Healthcare · Mental Wellness',
       k: 'custom',
@@ -49,6 +40,15 @@
       u: 'https://ni-studio.github.io/Halden-Reeve/',
       ms: 'Laman web korporat konsep untuk firma kejuruteraan struktur yang memaparkan profil kepimpinan dan senarai perkhidmatan.',
       en: 'A concept corporate website for a structural engineering firm showcasing services and leadership profiles.'
+    },
+    {
+      n: 'Penang Transportation Service',
+      tag: 'Transportation · Car Rental',
+      k: 'corporate',
+      t: 1,
+      u: 'https://penangtransportservice.com/',
+      ms: 'Laman web perkhidmatan kereta sewa di Pulau Pinang yang memudahkan pelanggan melihat pilihan kenderaan dan membuat tempahan.',
+      en: 'A Penang car rental service website that helps customers explore vehicle options and make bookings easily.'
     },
     {
       n: 'Rehoboth Resources (M) Sdn. Bhd.',
