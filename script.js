@@ -51,59 +51,72 @@
   /* Interactive Hero Quick Project Estimator */
   var estimator = $('#estimator');
   if (estimator) {
+    var CHECK_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>';
     var SERVICES = {
       landing: {
-        name: isEn ? 'Landing Page' : 'Landing Page',
+        name: 'Landing Page',
         price: 'RM 1,500',
-        pct: 30,
         desc: isEn
-          ? 'Focused single-page campaign or product site engineered for WhatsApp enquiries and mobile speed.'
-          : 'Laman kempen atau produk satu halaman berfokus penukaran pantas & integrasi WhatsApp.',
+          ? 'Single-page site for campaigns, products, or events built for WhatsApp enquiries.'
+          : 'Laman satu halaman untuk kempen, produk atau acara dengan fokus WhatsApp.',
+        points: isEn
+          ? ['Custom single-page layout', 'Mobile-first speed & basic SEO', 'Direct WhatsApp enquiry flow']
+          : ['Reka bentuk satu halaman tersuai', 'Responsif penuh & asas SEO', 'Butang WhatsApp terus'],
         url: isEn ? '/en/services/landing-page/' : '/servis/landing-page/'
       },
       corporate: {
-        name: isEn ? 'Corporate Website' : 'Corporate Website',
+        name: 'Corporate Website',
         price: 'RM 3,500',
-        pct: 70,
         desc: isEn
-          ? 'Multi-section company website with credible architecture, bilingual option, and technical SEO setup.'
-          : 'Laman web syarikat rasmi dengan struktur meyakinkan, sokongan dwibahasa & asas SEO teknikal.',
+          ? 'Company website with clear service structure, bilingual option, and technical SEO.'
+          : 'Laman web syarikat dengan struktur servis jelas, pilihan dwibahasa dan SEO asas.',
+        points: isEn
+          ? ['Multi-section company architecture', 'Optional BM & English static pages', 'Search Console & schema setup']
+          : ['Struktur profil & servis syarikat', 'Pilihan dwibahasa BM & Inggeris', 'Asas SEO teknikal & schema'],
         url: isEn ? '/en/services/corporate-website/' : '/servis/corporate-website/'
       },
       ecommerce: {
-        name: isEn ? 'E-commerce Website' : 'E-commerce Website',
+        name: 'E-commerce Website',
         price: 'RM 4,000',
-        pct: 80,
         desc: isEn
-          ? 'Online store with product catalogue, secure checkout flow, and CHIP Malaysian payment gateway.'
-          : 'Kedai dalam talian dengan katalog produk, checkout selamat & gerbang pembayaran CHIP Malaysia.',
+          ? 'Online store with product catalogue, checkout flow, and CHIP payment integration.'
+          : 'Kedai online dengan katalog produk, checkout selamat dan integrasi bayaran CHIP.',
+        points: isEn
+          ? ['Product catalogue & variant controls', 'Mobile-friendly cart & checkout', 'CHIP Malaysian payment gateway']
+          : ['Pengurusan katalog & stok produk', 'Troli & checkout mesra telefon', 'Gerbang bayaran tempatan CHIP'],
         url: isEn ? '/en/services/ecommerce/' : '/servis/ecommerce/'
       },
       custom: {
-        name: isEn ? 'Custom Website' : 'Custom Website',
+        name: 'Custom Website',
         price: 'RM 4,500',
-        pct: 90,
         desc: isEn
-          ? 'Bespoke website designed and coded from scratch around your brief without rigid templates.'
-          : 'Dibina khas dari asas mengikut keperluan jenama anda tanpa bergantung pada templat siap.',
+          ? 'Designed and coded from scratch around your brief without rigid templates.'
+          : 'Direka dan dikod dari asas mengikut keperluan projek tanpa templat siap.',
+        points: isEn
+          ? ['Bespoke UI/UX from scratch', 'Tailored interactive workflows', 'Clean, maintainable codebase']
+          : ['Reka bentuk unik dari kosong', 'Aliran interaksi khas mengikut brief', 'Kod bersih mudah diselenggara'],
         url: isEn ? '/en/services/custom-website/' : '/servis/custom-website/'
       },
       pwa: {
-        name: isEn ? 'Web App PWA' : 'Web App PWA',
+        name: 'Web App PWA',
         price: 'RM 4,500',
-        pct: 90,
         desc: isEn
-          ? 'Installable Progressive Web App that launches fast on phones and supports offline workflows.'
-          : 'Aplikasi web boleh dipasang di telefon pintar dengan muatan pantas dan sokongan luar talian.',
+          ? 'Installable web app that launches fast on phones and works offline.'
+          : 'Aplikasi web boleh dipasang di telefon, pantas dan menyokong mod luar talian.',
+        points: isEn
+          ? ['Add-to-home-screen manifest', 'Service worker caching & offline base', 'Responsive app-like mobile UX']
+          : ['Boleh dipasang ke skrin telefon', 'Cache pantas & sokongan offline asas', 'Antaramuka mesra sentuhan'],
         url: isEn ? '/en/services/web-app-pwa/' : '/servis/web-app-pwa/'
       },
       system: {
-        name: isEn ? 'Web System Website' : 'Web System Website',
+        name: 'Web System Website',
         price: 'RM 5,000',
-        pct: 100,
         desc: isEn
-          ? 'Internal business system, admin dashboard, or customer portal built with Laravel, PHP & MySQL.'
-          : 'Sistem pengurusan dalaman, dashboard & portal pelanggan menggunakan Laravel, PHP & MySQL.',
+          ? 'Internal systems, admin dashboards, and customer portals with Laravel & MySQL.'
+          : 'Sistem dalaman, dashboard & portal pelanggan menggunakan Laravel dan MySQL.',
+        points: isEn
+          ? ['Laravel, PHP & MySQL architecture', 'Role-based login & admin controls', 'Optional CHIP payment integration']
+          : ['Backend Laravel, PHP & MySQL', 'Log masuk & kawalan peranan pengguna', 'Pilihan integrasi bayaran CHIP'],
         url: isEn ? '/en/services/web-system/' : '/servis/sistem-web/'
       }
     };
@@ -115,7 +128,7 @@
     var opts = $$('.cselect-opt', estimator);
     var estPrice = $('#estPrice');
     var estDesc = $('#estDesc');
-    var estProg = $('#estProg');
+    var estList = $('#estList');
     var estDetail = $('#estDetailLink');
     var estWa = $('#estWaBtn');
 
@@ -133,7 +146,11 @@
       if (cval) cval.textContent = svc.name + ' (' + svc.price + '+)';
       if (estPrice) estPrice.textContent = svc.price;
       if (estDesc) estDesc.textContent = svc.desc;
-      if (estProg) estProg.style.width = svc.pct + '%';
+      if (estList) {
+        estList.innerHTML = svc.points.map(function (pt) {
+          return '<li>' + CHECK_ICON + '<span>' + pt + '</span></li>';
+        }).join('');
+      }
       if (estDetail) estDetail.setAttribute('href', svc.url);
       if (estWa) {
         var msg = isEn
@@ -141,8 +158,8 @@
           : 'Hai NI Studio Technology, saya berminat untuk sebut harga ' + svc.name + ' (bermula ' + svc.price + ').';
         estWa.setAttribute('href', 'https://wa.me/601112085054?text=' + encodeURIComponent(msg));
         estWa.textContent = isEn
-          ? 'Request ' + svc.name + ' Quote →'
-          : 'Mohon Sebut Harga ' + svc.name + ' →';
+          ? 'Request ' + svc.name + ' Quote'
+          : 'Sebut Harga ' + svc.name;
       }
     }
 

@@ -117,8 +117,8 @@ We build with Laravel, PHP, MySQL, JavaScript, Cloudflare for security and DNS, 
 ### How does working with NI Studio Technology work?
 You work directly with the founder and developer who designs and codes your project. With no agency layers or long hand-offs, communication stays clear from brief to launch.
 
-### Are websites mobile-friendly and ready for SEO, AEO & GEO?
-Yes. Every site is responsive across phones, tablets, and desktops with semantic HTML, clean technical metadata, structured FAQ content (AEO), and Schema.org plus llms.txt readiness (GEO).
+### Are websites mobile-friendly and ready for SEO?
+Yes. Every site is responsive across phones, tablets, and desktops with semantic HTML, clean metadata, structured FAQ content, Schema.org markup, and llms.txt.
 
 ### How do I request a project quote?
 Select a service in the quick estimator on our homepage or message us directly via WhatsApp (+60 11-1208 5054) or email (naqib@nistudio.my) with a brief summary of your goals.
