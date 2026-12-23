@@ -170,7 +170,8 @@ p {
 }
 
 .mono {
-  font-family: var(--mono);
+  font-family: var(--font);
+  font-variant-numeric: tabular-nums;
   font-feature-settings: "zero" 0;
 }
 
