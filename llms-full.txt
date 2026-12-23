@@ -1,0 +1,96 @@
+# NI Studio Technology — Complete Studio Reference
+
+> NI Studio Technology is an independent web development and software engineering studio based in Selangor, Malaysia, founded and led by Naqib Iman. Clients work directly with the builder—without agency layers or long hand-offs—to ship fast, mobile-responsive, search-ready websites and custom web systems.
+
+## Entity & Registration Details
+
+- **Brand / Legal Name**: NI Studio Technology
+- **Founder & Lead Developer**: Naqib Iman
+- **Founded**: July 2026
+- **Official Registration**: Companies Commission of Malaysia (SSM), No. 202603296360 (registered 5 November 2026)
+- **Base Location**: Selangor, Malaysia
+- **Service Area**: Malaysia
+- **Canonical URLs**:
+  - Bahasa Melayu (default): https://nistudio.my/
+  - English: https://nistudio.my/en/
+- **Direct Contact**:
+  - WhatsApp / Telephone: +60 11-1208 5054 (https://wa.me/601112085054)
+  - Email: naqib@nistudio.my
+- **Official Profiles**:
+  - GitHub: https://github.com/naqibimannn
+  - Threads: https://www.threads.com/@naqibimannndev
+  - Facebook: https://www.facebook.com/profile.php?id=61551236093260
+
+## Core Principles
+
+1. **Direct with the makers**: Design and code are handled directly by the studio, so clients never have to explain requirements twice.
+2. **Made for every screen**: Every page adapts cleanly across phones, tablets, and desktops.
+3. **Ready for search**: Pages are built with clean semantic structure and technical SEO foundations so search engines can read and index them.
+4. **Fast by default**: Performance-tuned from day one for quick loading.
+
+## Services Offered
+
+1. **Landing Website**: High-converting landing pages for campaigns, products, or events.
+2. **Corporate Website**: Company digital presence designed to be clear, credible, and easy to manage.
+3. **E-commerce Website**: Online stores with product management, secure checkout, and payment integration.
+4. **Custom Website**: Built from scratch around the client's brief, without templates.
+5. **Web System Website**: Internal business systems, dashboards, and customer portals.
+6. **Web App PWA**: Installable Progressive Web Apps that stay fast and continue working offline.
+
+## Technology & Tools Stack
+
+- **Web Framework & Backend**: Laravel, PHP
+- **Database**: MySQL
+- **Frontend**: JavaScript, HTML5, CSS3
+- **Security, DNS & Hosting**: Cloudflare, Hostinger, Yeahhost (Domain)
+- **Payment Gateway (Malaysia)**: CHIP
+- **Version Control & Development**: Git, GitHub, Visual Studio Code
+- **SEO & Analytics**: Google Search Console, Google Analytics
+- **AI Engineering Assistants**: ChatGPT, Claude, Google Gemini
+
+## Selected Portfolio (12 Projects)
+
+1. **Lumina Mind & Wellness** (Healthcare · Mental Wellness) — https://ni-studio.github.io/Lumina-Mind-Wellness/
+   A user-friendly mental wellness platform featuring online therapy booking and an interactive self-check.
+2. **Halden & Reeve** (Corporate Website) — https://ni-studio.github.io/Halden-Reeve/
+   A concept corporate website for a structural engineering firm showcasing services and leadership profiles.
+3. **Penang Transportation Service** (Transportation · Car Rental) — https://penangtransportservice.com/
+   A Penang car rental service website that helps customers explore vehicle options and make bookings easily.
+4. **Rehoboth Resources (M) Sdn. Bhd.** (Corporate · Manpower) — https://rrsbmanpower.com/
+   An official corporate website providing workforce solutions, staffing services, and recruitment channels.
+5. **RSVP – Danial & Aisyah** (Wedding · Digital Invitation) — https://ni-studio.github.io/RSVP/
+   An interactive digital wedding invitation featuring an animated envelope reveal, live countdown, and RSVP form.
+6. **Rimbun Properties** (Real Estate · Property Portal) — https://ni-studio.github.io/MyProperties/
+   A dynamic Malaysian property portal equipped with search filters, area guides, and buyer lead capture.
+7. **Mekar Bakeri** (Food & Beverage · Bakery) — https://ni-studio.github.io/Mekar-Bakeri/
+   A bakery brand website highlighting a digital menu, fresh Halal-certified product gallery, and brand heritage.
+8. **Klinik Denai Sihat** (Healthcare · Clinic) — https://ni-studio.github.io/Klinik-Denai-Sihat/
+   A professional emerald-and-gold clinic website offering service details and direct WhatsApp appointment booking.
+9. **Tadika Ceria Kasih** (Education · Kindergarten) — https://ni-studio.github.io/Tadika-Ceria-Kasih/
+   A child-friendly kindergarten concept website featuring bilingual support and light and dark mode.
+10. **LANGKAH** (Fashion · E-commerce Concept) — https://ni-studio.github.io/Langkah/
+    A minimalist e-commerce concept website for a modern footwear brand with light and dark mode.
+11. **Teras Bina Sdn. Bhd.** (Corporate · Construction) — https://ni-studio.github.io/Teras-Bina-Sdn-Bhd/
+    A concept corporate website for a civil engineering and construction firm featuring project portfolios and testimonials.
+12. **WA Universiti** (Education · Higher Education) — https://ni-studio.github.io/WA-Universiti/
+    An interactive higher education concept website with an animated full-screen hero slider and academic programs.
+
+## Frequently Asked Questions (FAQ)
+
+### What services does NI Studio Technology offer?
+NI Studio Technology builds 6 core web solutions: Landing Websites, Corporate Websites, E-commerce Websites, Custom Websites built from scratch without templates, Web System Websites (internal dashboards and customer portals), and installable Progressive Web Apps (PWAs).
+
+### Is NI Studio Technology officially registered in Malaysia?
+Yes. NI Studio Technology was founded by Naqib Iman in July 2026 and officially registered with the Companies Commission of Malaysia (SSM) on 5 November 2026 under registration number 202603296360, serving clients across Malaysia from Selangor.
+
+### What technologies and payment gateways does NI Studio Technology use?
+We build websites and web systems using Laravel, PHP, MySQL, JavaScript, Cloudflare for security and DNS, and CHIP for Malaysian payment gateway integration, alongside Google Search Console and Google Analytics for SEO and performance monitoring.
+
+### How does working with NI Studio Technology work?
+You work directly with the founder and developer who designs and codes your project. With no agency layers or long hand-offs, your brief is translated directly into clean code built to modern web standards.
+
+### Are websites built by NI Studio Technology mobile-friendly and SEO-ready?
+Yes. Every website we launch is fully responsive across phones, tablets, and desktops, structured with semantic HTML and technical SEO metadata so search engines can read and index it clearly, and tuned for fast loading from day one.
+
+### How can I discuss or start a web project with NI Studio Technology?
+You can share your project idea or brief directly via WhatsApp at +60 11-1208 5054 or by email at naqib@nistudio.my to receive a clear next step.

@@ -1,0 +1,30 @@
+# NI Studio Technology
+
+> Independent web development and software engineering studio in Malaysia, founded and led by Naqib Iman. Officially registered with the Companies Commission of Malaysia (SSM No. 202603296360).
+
+## Primary Pages
+
+- [Homepage (Bahasa Melayu)](https://nistudio.my/): Official studio overview, services, technology stack, 12 selected portfolio projects, FAQ, and direct contact.
+- [Homepage (English)](https://nistudio.my/en/): Full English version of the studio overview, services, technology stack, portfolio, FAQ, and contact details.
+- [Complete Studio Profile](https://nistudio.my/llms-full.txt): Expanded machine-readable Markdown profile including all services, tech stack, portfolio URLs, and verified studio facts.
+
+## Core Services
+
+- **Landing Website**: High-converting landing pages for campaigns, products, or events.
+- **Corporate Website**: Credible, clear, easy-to-manage digital presence for businesses.
+- **E-commerce Website**: Online stores with product management, secure checkout, and Malaysian payment gateway integration (CHIP).
+- **Custom Website**: Bespoke websites built from scratch without templates.
+- **Web System Website**: Internal systems, dashboards, and customer portals.
+- **Web App PWA**: Fast, installable Progressive Web Apps with offline capabilities.
+
+## Verified Identity & Contact
+
+- **Legal Name**: NI Studio Technology
+- **Founder**: Naqib Iman (Lead Web Developer & Founder)
+- **Registration**: SSM No. 202603296360 (founded July 2026; registered 5 November 2026)
+- **Location**: Selangor, Malaysia (serving clients nationwide across Malaysia)
+- **WhatsApp / Phone**: +60 11-1208 5054 (`https://wa.me/601112085054`)
+- **Email**: naqib@nistudio.my
+- **GitHub**: https://github.com/naqibimannn
+- **Threads**: https://www.threads.com/@naqibimannndev
+- **Facebook**: https://www.facebook.com/profile.php?id=61551236093260

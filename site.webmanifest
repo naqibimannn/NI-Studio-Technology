@@ -1,0 +1,17 @@
+{
+  "name": "NI Studio Technology",
+  "short_name": "NI Studio",
+  "description": "Studio pembangunan web bebas di Malaysia oleh Naqib Iman.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#0071e3",
+  "lang": "ms-MY",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "405x293",
+      "type": "image/png"
+    }
+  ]
+}

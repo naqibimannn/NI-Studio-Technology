@@ -114,8 +114,8 @@ h1, h2, h3, p { margin: 0; }
 .lnk:hover, .lnk.on { color: var(--ink); }
 .tools { display: flex; align-items: center; gap: 6px; }
 .seg { display: flex; padding: 3px; border-radius: 999px; background: var(--chip); }
-.seg button { min-width: 36px; height: 28px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .03em; color: var(--ink-2); transition: background-color .3s, color .3s, box-shadow .3s; }
-.seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .18); }
+.seg button, .seg a { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; height: 28px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: .03em; color: var(--ink-2); transition: background-color .3s, color .3s, box-shadow .3s; }
+.seg button[aria-pressed="true"], .seg a[aria-current="page"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .18); }
 .icon { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: var(--ink); transition: background-color .3s, transform .3s var(--ease); }
 .icon:hover { background: var(--chip); }
 .icon:active { transform: scale(.92); }
@@ -416,7 +416,7 @@ body.swap [data-en] { opacity: 0; }
   .pillars { grid-template-columns: minmax(0, 1fr); }
   .hero-c { padding: 90px 16px 120px; }
   .brand { font-size: 14px; }
-  .seg button { min-width: 34px; padding: 0 8px; }
+  .seg button, .seg a { min-width: 34px; padding: 0 8px; }
   .ssm { text-align: left; }
   .crow:hover { transform: none; }
   .contact { border-radius: 28px; }
@@ -523,7 +523,7 @@ section[id] { scroll-margin-top: 96px; }
 
 @media (max-width: 380px) {
   .brand { font-size: 12px; letter-spacing: .02em; }
-  .seg button { min-width: 30px; padding-inline: 6px; }
+  .seg button, .seg a { min-width: 30px; padding-inline: 6px; }
   .icon { width: 32px; height: 32px; }
   .hero h1 { font-size: clamp(2rem, 11.5vw, 2.7rem); }
   .hero .eyebrow { font-size: 11px; }
@@ -548,4 +548,52 @@ section[id] { scroll-margin-top: 96px; }
   .hero h1 { font-size: clamp(2rem, 5vw, 3rem); }
   .hero .sub { margin-top: 12px; }
   .hero .cta { margin-top: 20px; }
+}
+
+/* AEO FAQ section */
+.faq-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.3fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.faq-head { position: sticky; top: 108px; }
+.faq-head .faq-sub { margin-top: 18px; color: var(--ink-2); max-width: 42ch; font-size: 16px; line-height: 1.55; }
+.faq-list { display: grid; gap: 12px; }
+.faq-item { border-radius: var(--r-md); padding: 0; overflow: hidden; }
+.faq-item:hover { transform: translateY(-2px); }
+.faq-item summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  font-size: 16.5px;
+  font-weight: 600;
+  letter-spacing: -.015em;
+  line-height: 1.35;
+  cursor: pointer;
+  color: var(--ink);
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "";
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--chip);
+  background-image: linear-gradient(currentColor, currentColor), linear-gradient(currentColor, currentColor);
+  background-position: center;
+  background-size: 10px 1.6px, 1.6px 10px;
+  background-repeat: no-repeat;
+  transition: transform .35s var(--ease), background-color .3s;
+}
+.faq-item[open] summary::after { transform: rotate(45deg); background-color: color-mix(in srgb, var(--accent) 16%, var(--chip)); color: var(--accent); }
+.faq-a { padding: 0 24px 22px; color: var(--ink-2); font-size: 15.5px; line-height: 1.6; max-width: 64ch; }
+.faq-a p { margin: 0; }
+
+@media (max-width: 960px) {
+  .faq-grid { grid-template-columns: minmax(0, 1fr); }
+  .faq-head { position: static; }
+}
+@media (max-width: 540px) {
+  .faq-item summary { padding: 17px 18px; font-size: 15.5px; }
+  .faq-a { padding: 0 18px 18px; font-size: 14.5px; }
 }

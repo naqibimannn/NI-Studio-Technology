@@ -1,5 +1,18 @@
 User-agent: *
 Allow: /
 
+# Search & AI Search Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 # Sitemaps
 Sitemap: https://nistudio.my/sitemap.xml

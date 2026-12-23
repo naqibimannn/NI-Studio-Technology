@@ -4,21 +4,21 @@
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  var lang = 'ms';
+  var pageLang = root.lang === 'en' ? 'en' : 'ms';
+  var lang = pageLang;
   try {
-    var l0 = localStorage.getItem('ni-lang');
-    if (l0 === 'en' || l0 === 'ms') lang = l0;
-    else if (new URLSearchParams(window.location.search).get('lang') === 'en') lang = 'en';
+    var qpLang = new URLSearchParams(window.location.search).get('lang');
+    if (qpLang === 'en' || qpLang === 'ms') lang = qpLang;
   } catch (e) {}
 
   var seoText = {
     ms: {
       title: "NI Studio Technology | Web Design & Development Malaysia",
-      desc: "Studio pembangunan web bebas di Malaysia oleh Naqib Iman. Kepakaran dalam membina Landing Page, Website Korporat, Sistem Pengurusan Web, dan Web App PWA berprestasi tinggi."
+      desc: "Studio pembangunan web bebas di Malaysia oleh Naqib Iman. Bina landing page, laman korporat, e-dagang, sistem web & PWA pantas."
     },
     en: {
-      title: "NI Studio Technology | Web Design & Engineering Studio Malaysia",
-      desc: "Independent web development and engineering studio in Malaysia by Naqib Iman. We build fast, high-converting Landing Pages, Corporate Sites, Web Systems, and PWAs."
+      title: "NI Studio Technology | Web Design & Engineering Malaysia",
+      desc: "Independent Malaysian web development studio by Naqib Iman. Custom landing pages, corporate websites, e-commerce, web systems & PWAs."
     }
   };
 
@@ -151,24 +151,31 @@
   }
 
   var perSlide = 3;
-  var totalSlides = Math.ceil(P.length / perSlide);
-  var slidesHTML = '';
-  for (var s = 0; s < totalSlides; s++) {
-    var group = P.slice(s * perSlide, (s + 1) * perSlide);
-    slidesHTML += '<div class="pf-slide" role="tabpanel" aria-label="Slaid ' + (s + 1) + '">' +
-      group.map(function (p, idx) { return card(p, s * perSlide + idx); }).join('') +
-      '</div>';
-  }
-  $('#pfTrack').innerHTML = slidesHTML;
+  var pfTrack = $('#pfTrack');
+  var pfPages = $('#pfPages');
+  var existingSlides = $$('.pf-slide', pfTrack);
+  var totalSlides = existingSlides.length || Math.ceil(P.length / perSlide);
 
-  var pagesHTML = '';
-  for (var pIdx = 0; pIdx < totalSlides; pIdx++) {
-    pagesHTML += '<button class="page-btn" data-slide="' + pIdx + '" aria-current="' + (pIdx === 0 ? 'true' : 'false') + '" aria-label="Halaman ' + (pIdx + 1) + '">' + (pIdx + 1) + '</button>';
+  if (!existingSlides.length && pfTrack) {
+    var slidesHTML = '';
+    for (var s = 0; s < totalSlides; s++) {
+      var group = P.slice(s * perSlide, (s + 1) * perSlide);
+      slidesHTML += '<div class="pf-slide" role="tabpanel" aria-label="Slaid ' + (s + 1) + '">' +
+        group.map(function (p, idx) { return card(p, s * perSlide + idx); }).join('') +
+        '</div>';
+    }
+    pfTrack.innerHTML = slidesHTML;
   }
-  $('#pfPages').innerHTML = pagesHTML;
+
+  if (pfPages && !$$('.page-btn', pfPages).length) {
+    var pagesHTML = '';
+    for (var pIdx = 0; pIdx < totalSlides; pIdx++) {
+      pagesHTML += '<button class="page-btn" data-slide="' + pIdx + '" aria-current="' + (pIdx === 0 ? 'true' : 'false') + '" aria-label="Halaman ' + (pIdx + 1) + '">' + (pIdx + 1) + '</button>';
+    }
+    pfPages.innerHTML = pagesHTML;
+  }
 
   var curSlide = 0;
-  var pfTrack = $('#pfTrack');
   var prevBtn = $('#pfPrev');
   var nextBtn = $('#pfNext');
   var pageBtns = $$('.page-btn');
@@ -211,9 +218,9 @@
   $$('[data-en]').forEach(function (el) { el.dataset.ms = el.textContent.replace(/\s+/g, ' ').trim(); });
   function paint() {
     $$('[data-en]').forEach(function (el) { el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ms; });
-    $$('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
+    $$('button[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     root.lang = lang;
-    
+
     document.title = seoText[lang].title;
     var descEl = $('#pageDesc'); if (descEl) descEl.setAttribute('content', seoText[lang].desc);
     var ogT = $('#ogTitle'); if (ogT) ogT.setAttribute('content', seoText[lang].title);
@@ -231,7 +238,7 @@
     document.body.classList.add('swap');
     setTimeout(function () { paint(); document.body.classList.remove('swap'); }, 170);
   }
-  $$('[data-lang]').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
+  $$('button[data-lang]').forEach(function (b) { b.addEventListener('click', function () { setLang(b.dataset.lang); }); });
 
   $('#theme').addEventListener('click', function () {
     var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
@@ -242,7 +249,7 @@
   });
 
   var nav = $('#nav'), links = $('#links'), ind = $('#ind');
-  var ids = ['home', 'about', 'services', 'technology', 'portfolio', 'contact'];
+  var ids = ['home', 'about', 'services', 'technology', 'portfolio', 'faq', 'contact'];
   var sectionElements = ids.map(function (id) { return document.getElementById(id); });
   var homeview = $('#homeview');
   var current = 'home';
@@ -323,7 +330,7 @@
   window.addEventListener('scroll', onScroll, { passive: true });
 
   [['.kicker', 'left'], ['.photo', 'right'], ['.pillars li', 'zoom'], ['.svc', 'zoom'],
-   ['.pf-viewport', 'zoom'], ['.pf-controls', 'fade'], ['.contact', 'zoom']].forEach(function (m) {
+   ['.pf-viewport', 'zoom'], ['.pf-controls', 'fade'], ['.faq-item', 'fade'], ['.contact', 'zoom']].forEach(function (m) {
     $$(m[0]).forEach(function (el) { el.dataset.rv = m[1]; });
   });
   $$('.about-l .rv').forEach(function (el, i) { el.dataset.i = i; });
@@ -427,7 +434,7 @@
     b.addEventListener('pointerleave', function () { b.style.setProperty('--tx', '0px'); b.style.setProperty('--ty', '0px'); });
   });
 
-  if (lang === 'en') paint(); else root.lang = 'ms';
+  if (lang !== pageLang) paint(); else root.lang = pageLang;
   moveInd();
   spy();
   onScroll();
