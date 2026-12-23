@@ -1,6 +1,8 @@
 (function () {
   var root = document.documentElement;
   var isEn = root.lang === 'en';
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var finePointer = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
   function $(s, r) { return (r || document).querySelector(s); }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
@@ -19,6 +21,86 @@
       try { localStorage.setItem('ni-theme', next); } catch (e) {}
       applyTheme(next);
     });
+  }
+
+  /* Sticky header elevation + top scroll progress hairline */
+  var header = $('header.site-header');
+  var progressBar = document.createElement('div');
+  progressBar.className = 'scroll-progress';
+  progressBar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(progressBar);
+
+  var scrollTick = false;
+  function onScroll() {
+    if (scrollTick) return;
+    scrollTick = true;
+    requestAnimationFrame(function () {
+      scrollTick = false;
+      var y = window.scrollY || window.pageYOffset || 0;
+      if (header) header.classList.toggle('scrolled', y > 10);
+      var max = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      var pct = Math.min(1, Math.max(0, y / max));
+      progressBar.style.transform = 'scaleX(' + pct.toFixed(4) + ')';
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* Progressive scroll-triggered staggered reveals */
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var groups = [
+      '.sec-head',
+      '.feat-grid .feat-card',
+      '.steps-grid .step-card',
+      '.info-banner',
+      '.quote-left',
+      '.pricing-card',
+      '.portfolio-grid .proj-card',
+      '.faq-box .faq-item',
+      '.support-grid .support-card',
+      '.content-card',
+      '.case-meta-strip',
+      '.compare-table-wrap',
+      '.related-grid .feat-card'
+    ];
+    var targets = [];
+    groups.forEach(function (sel) {
+      $$(sel).forEach(function (el, idx) {
+        if (el.dataset.rvInit) return;
+        el.dataset.rvInit = '1';
+        el.style.setProperty('--stagger', String(idx % 6));
+        targets.push(el);
+      });
+    });
+
+    var vh = window.innerHeight || 800;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.05 });
+
+    targets.forEach(function (el) {
+      var rect = el.getBoundingClientRect();
+      if (rect.top > vh * 0.92) {
+        el.classList.add('will-reveal');
+        io.observe(el);
+      }
+    });
+  }
+
+  /* Subtle pointer-tracking sheen on interactive cards (desktop fine pointer) */
+  if (finePointer && !reduceMotion) {
+    document.addEventListener('pointermove', function (e) {
+      var card = e.target.closest && e.target.closest('.feat-card, .step-card, .support-card, .proj-card');
+      if (!card) return;
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left).toFixed(1) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top).toFixed(1) + 'px');
+    }, { passive: true });
   }
 
   /* Mobile navigation drawer */
@@ -126,6 +208,7 @@
     var cval = $('.cselect-val', estimator);
     var cmenu = $('.cselect-menu', estimator);
     var opts = $$('.cselect-opt', estimator);
+    var estSummary = $('.est-summary', estimator);
     var estPrice = $('#estPrice');
     var estDesc = $('#estDesc');
     var estList = $('#estList');
@@ -138,7 +221,7 @@
       if (cbtn) cbtn.setAttribute('aria-expanded', 'false');
     }
 
-    function selectService(key) {
+    function selectService(key, animate) {
       var svc = SERVICES[key] || SERVICES.landing;
       opts.forEach(function (o) {
         o.setAttribute('aria-selected', String(o.getAttribute('data-value') === key));
@@ -161,6 +244,11 @@
           ? 'Request ' + svc.name + ' Quote'
           : 'Sebut Harga ' + svc.name;
       }
+      if (animate && estSummary && !reduceMotion) {
+        estSummary.classList.remove('is-swapping');
+        void estSummary.offsetWidth;
+        estSummary.classList.add('is-swapping');
+      }
     }
 
     if (cbtn && cmenu) {
@@ -171,7 +259,7 @@
       });
       opts.forEach(function (opt, idx) {
         opt.addEventListener('click', function () {
-          selectService(opt.getAttribute('data-value'));
+          selectService(opt.getAttribute('data-value'), true);
           closeDropdown();
           cbtn.focus();
         });
@@ -206,7 +294,7 @@
       });
     }
 
-    selectService('landing');
+    selectService('landing', false);
   }
 
   /* Portfolio category filter (all cards stay in static HTML for SEO) */
@@ -225,7 +313,10 @@
           var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
           var match = filter === 'all' || cats.indexOf(filter) !== -1;
           card.hidden = !match;
-          if (match) shown++;
+          if (match) {
+            card.classList.add('is-visible');
+            shown++;
+          }
         });
         if (pfCount) {
           pfCount.textContent = isEn
@@ -248,7 +339,9 @@
         });
         faqItems.forEach(function (item) {
           var cat = item.getAttribute('data-faq-cat');
-          item.hidden = !(filter === 'all' || cat === filter);
+          var match = filter === 'all' || cat === filter;
+          item.hidden = !match;
+          if (match) item.classList.add('is-visible');
         });
       });
     });

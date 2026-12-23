@@ -14,25 +14,26 @@
   </script>
   <style>
     :root {
-      --bg: #F8FAF9;
+      --bg: #F5F5F6;
       --card: #FFFFFF;
-      --tint: #EDF5F2;
-      --fg: #0F1F24;
-      --fg-muted: #4C6067;
-      --accent: #0F6E5C;
-      --accent-hover: #0B584A;
-      --petrol: #0E2930;
-      --border: #D7E3DF;
+      --tint: #F4F4F5;
+      --fg: #111113;
+      --fg-muted: #52525B;
+      --accent: #18181B;
+      --accent-hover: #323236;
+      --petrol: #111113;
+      --border: #E4E4E7;
     }
     :root[data-theme="dark"] {
-      --bg: #0A1417;
-      --card: #101E23;
-      --tint: #172B32;
-      --fg: #EDF4F2;
-      --fg-muted: #98AEB5;
-      --accent: #1F9D85;
-      --accent-hover: #2BB896;
-      --border: #1E323A;
+      --bg: #09090B;
+      --card: #121215;
+      --tint: #18181C;
+      --fg: #FAFAFA;
+      --fg-muted: #A1A1AA;
+      --accent: #FAFAFA;
+      --accent-hover: #E4E4E7;
+      --petrol: #18181B;
+      --border: #27272A;
     }
     *, *::before, *::after { box-sizing: border-box; }
     body {
@@ -71,7 +72,7 @@
       font-family: "Geist", -apple-system, BlinkMacSystemFont, sans-serif;
       font-variant-numeric: tabular-nums;
       font-feature-settings: "zero" 0;
-      color: #22C59E;
+      color: #A1A1AA;
       font-size: 12px;
     }
     .box-body {
@@ -123,6 +124,7 @@
       border-color: var(--accent);
       color: #FFFFFF;
     }
+    :root[data-theme="dark"] a.btn.primary { color: #09090B; }
     a.btn.primary:hover { background: var(--accent-hover); }
     a.btn:hover { border-color: var(--accent); }
   </style>

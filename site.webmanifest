@@ -4,8 +4,8 @@
   "description": "Studio pembangunan web bebas di Malaysia oleh Naqib Iman.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F7F9F8",
-  "theme_color": "#0F6E5C",
+  "background_color": "#FFFFFF",
+  "theme_color": "#111113",
   "lang": "ms-MY",
   "icons": [
     {
