@@ -1,30 +1,43 @@
 # NI Studio Technology
 
-> Independent web development and software engineering studio in Malaysia, founded and led by Naqib Iman. Officially registered with the Companies Commission of Malaysia (SSM No. 202603296360).
+> Independent web development and software engineering studio based in Selangor, Malaysia, founded and led by Naqib Iman. Officially registered with the Companies Commission of Malaysia (SSM No. 202603296360).
 
-## Primary Pages
+## Starting Prices (MYR)
 
-- [Homepage (Bahasa Melayu)](https://nistudio.my/): Official studio overview, services, technology stack, 12 selected portfolio projects, FAQ, and direct contact.
-- [Homepage (English)](https://nistudio.my/en/): Full English version of the studio overview, services, technology stack, portfolio, FAQ, and contact details.
-- [Complete Studio Profile](https://nistudio.my/llms-full.txt): Expanded machine-readable Markdown profile including all services, tech stack, portfolio URLs, and verified studio facts.
+- **Landing Page**: from RM 1,500
+- **Corporate Website**: from RM 3,500
+- **E-commerce Website**: from RM 4,000
+- **Custom Website**: from RM 4,500
+- **Web App PWA**: from RM 4,500
+- **Web System Website**: from RM 5,000
 
-## Core Services
+## Core Pages (Bahasa Melayu & English)
 
-- **Landing Website**: High-converting landing pages for campaigns, products, or events.
-- **Corporate Website**: Credible, clear, easy-to-manage digital presence for businesses.
-- **E-commerce Website**: Online stores with product management, secure checkout, and Malaysian payment gateway integration (CHIP).
-- **Custom Website**: Bespoke websites built from scratch without templates.
-- **Web System Website**: Internal systems, dashboards, and customer portals.
-- **Web App PWA**: Fast, installable Progressive Web Apps with offline capabilities.
+- [Homepage (BM)](https://nistudio.my/) | [Homepage (EN)](https://nistudio.my/en/)
+- [Pricing & Packages (BM)](https://nistudio.my/harga/) | [Pricing & Packages (EN)](https://nistudio.my/en/pricing/)
+- [Portfolio & Case Studies (BM)](https://nistudio.my/projek/) | [Portfolio & Case Studies (EN)](https://nistudio.my/en/projects/)
+- [Web Design Selangor & KL (BM)](https://nistudio.my/web-design-selangor/) | [Web Design Selangor & KL (EN)](https://nistudio.my/en/web-design-selangor/)
+
+## Service Pages
+
+- [Landing Page (BM)](https://nistudio.my/servis/landing-page/) | [EN](https://nistudio.my/en/services/landing-page/)
+- [Corporate Website (BM)](https://nistudio.my/servis/corporate-website/) | [EN](https://nistudio.my/en/services/corporate-website/)
+- [E-commerce Website (BM)](https://nistudio.my/servis/ecommerce/) | [EN](https://nistudio.my/en/services/ecommerce/)
+- [Custom Website (BM)](https://nistudio.my/servis/custom-website/) | [EN](https://nistudio.my/en/services/custom-website/)
+- [Web App PWA (BM)](https://nistudio.my/servis/web-app-pwa/) | [EN](https://nistudio.my/en/services/web-app-pwa/)
+- [Web System Website (BM)](https://nistudio.my/servis/sistem-web/) | [EN](https://nistudio.my/en/services/web-system/)
+
+## Live Client Case Studies
+
+- [Penang Transportation Service (BM)](https://nistudio.my/projek/penang-transportation-service/) | [EN](https://nistudio.my/en/projects/penang-transportation-service/)
+- [Rehoboth Resources (M) Sdn. Bhd. (BM)](https://nistudio.my/projek/rehoboth-resources/) | [EN](https://nistudio.my/en/projects/rehoboth-resources/)
 
 ## Verified Identity & Contact
 
-- **Legal Name**: NI Studio Technology
+- **Legal Name**: NI Studio Technology (SSM No. 202603296360)
 - **Founder**: Naqib Iman (Lead Web Developer & Founder)
-- **Registration**: SSM No. 202603296360 (founded July 2026; registered 5 November 2026)
-- **Location**: Selangor, Malaysia (serving clients nationwide across Malaysia)
-- **WhatsApp / Phone**: +60 11-1208 5054 (`https://wa.me/601112085054`)
+- **Founded**: July 2026 (registered 5 November 2026)
+- **Location**: Selangor, Malaysia (serving Selangor, Kuala Lumpur & nationwide Malaysia)
+- **WhatsApp / Phone**: +60 11-1208 5054 (https://wa.me/601112085054)
 - **Email**: naqib@nistudio.my
-- **GitHub**: https://github.com/naqibimannn
-- **Threads**: https://www.threads.com/@naqibimannndev
-- **Facebook**: https://www.facebook.com/profile.php?id=61551236093260
+- **Complete Profile**: https://nistudio.my/llms-full.txt

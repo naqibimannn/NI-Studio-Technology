@@ -19,4 +19,202 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://nistudio.my/harga/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/harga/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/harga/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/pricing/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/harga/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/pricing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/harga/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/landing-page/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/landing-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/landing-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/landing-page/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/landing-page/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/landing-page/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/landing-page/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/landing-page/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/corporate-website/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/corporate-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/corporate-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/corporate-website/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/corporate-website/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/corporate-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/corporate-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/corporate-website/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/ecommerce/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/ecommerce/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/ecommerce/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/ecommerce/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/ecommerce/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/custom-website/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/custom-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/custom-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/custom-website/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/custom-website/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/custom-website/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/custom-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/custom-website/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/web-app-pwa/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/web-app-pwa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/web-app-pwa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/web-app-pwa/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/web-app-pwa/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/web-app-pwa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/web-app-pwa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/web-app-pwa/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/servis/sistem-web/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/sistem-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/web-system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/sistem-web/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/services/web-system/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/servis/sistem-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/services/web-system/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/servis/sistem-web/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/projek/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/projek/penang-transportation-service/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/penang-transportation-service/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/penang-transportation-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/penang-transportation-service/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/projects/penang-transportation-service/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/penang-transportation-service/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/penang-transportation-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/penang-transportation-service/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/projek/rehoboth-resources/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/rehoboth-resources/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/rehoboth-resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/rehoboth-resources/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/projects/rehoboth-resources/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/projek/rehoboth-resources/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/projects/rehoboth-resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/projek/rehoboth-resources/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/web-design-selangor/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/web-design-selangor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/web-design-selangor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/web-design-selangor/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://nistudio.my/en/web-design-selangor/</loc>
+    <xhtml:link rel="alternate" hreflang="ms-MY" href="https://nistudio.my/web-design-selangor/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://nistudio.my/en/web-design-selangor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nistudio.my/web-design-selangor/"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
 </urlset>
