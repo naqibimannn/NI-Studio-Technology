@@ -537,7 +537,7 @@
   <script>
   try { var _t = localStorage.getItem('ni-theme'); document.documentElement.setAttribute('data-theme', _t === 'dark' ? 'dark' : 'light'); } catch (e) { document.documentElement.setAttribute('data-theme', 'light'); }
   </script>
-  <link rel="stylesheet" href="/style.css?v=20261223-v5">
+  <link rel="stylesheet" href="/style.css?v=20261229-v6">
 </head>
 <body>
   <header class="site-header">
@@ -548,6 +548,7 @@
         <a href="/en/#servis">Services</a>
         <a href="/en/pricing/">Pricing</a>
         <a href="/en/projects/">Projects</a>
+        <a href="/en/#produk">Product</a>
         <a href="/en/web-design-selangor/">Selangor &amp; KL</a>
         <a href="/en/#hubungi">Contact</a>
         </div>
@@ -571,6 +572,7 @@
       <a class="mlink" href="/en/#servis">Services</a>
       <a class="mlink" href="/en/pricing/">Pricing</a>
       <a class="mlink" href="/en/projects/">Projects</a>
+      <a class="mlink" href="/en/#produk">Product</a>
       <a class="mlink" href="/en/web-design-selangor/">Selangor &amp; KL</a>
       <a class="mlink" href="/en/#hubungi">Contact</a>
       <div class="mnav-lang" role="group" aria-label="Bahasa / Language">
@@ -1063,6 +1065,171 @@
       </div>
     </section>
 
+    <section class="band sec-tint" id="produk">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2>Our Product, <span class="mute">built in-house.</span></h2>
+          <p>Beyond client projects, NI Studio Technology develops its own web products to solve everyday problems in Malaysia.</p>
+        </div>
+
+        <article class="product-card">
+          <div class="product-main">
+            <div class="product-top">
+              <div class="product-logo-wrap">
+                <img class="product-wordmark" src="/assets/images/bilzy-wordmark.webp" alt="Bilzy logo" width="560" height="212" loading="lazy" decoding="async">
+              </div>
+              <span class="status-dev" aria-label="Development status">
+                <span class="status-dev-dot" aria-hidden="true"></span>
+                Under Development
+              </span>
+            </div>
+
+            <div class="product-heading">
+              <h3>Bilzy — Shared House Bills &amp; Rental Management</h3>
+              <p>One web platform to calculate and split TNB electricity, water, and WiFi bills transparently with housemates — or manage room rentals, tenant deposits, automatic due dates, arrears, and tenancy agreements as a landlord.</p>
+            </div>
+
+            <div class="product-features">
+              <div class="prod-feat">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <div>
+                  <strong>Two Dedicated Modes</strong>
+                  <span>Shared Bills mode for housemates &amp; Landlord mode for property owners.</span>
+                </div>
+              </div>
+              <div class="prod-feat">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <div>
+                  <strong>Bill Links &amp; DuitNow QR</strong>
+                  <span>Share bills straight to WhatsApp with QR codes or bank details attached.</span>
+                </div>
+              </div>
+              <div class="prod-feat">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <div>
+                  <strong>Deposits &amp; Auto Arrears</strong>
+                  <span>Track deposits, rent due dates, and digital tenancy agreement archives.</span>
+                </div>
+              </div>
+              <div class="prod-feat">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>
+                <div>
+                  <strong>Built for Malaysia</strong>
+                  <span>Bilingual BM/EN support and CHIP payment gateway integration.</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chip-row product-tech" aria-label="Bilzy technologies">
+              <span class="chip">Laravel</span>
+              <span class="chip">PHP</span>
+              <span class="chip">CHIP</span>
+              <span class="chip">DuitNow QR</span>
+              <span class="chip">Web App</span>
+              <span class="chip">BM &amp; EN</span>
+            </div>
+
+            <div class="product-actions">
+              <a class="btn primary" href="https://wa.me/601112085054?text=Hi%20NI%20Studio%20Technology%2C%20I%20am%20interested%20in%20early%20access%20and%20updates%20for%20Bilzy." target="_blank" rel="noopener noreferrer">Join Early Interest</a>
+              <span class="product-note">Currently in active development — launch date to be announced.</span>
+            </div>
+          </div>
+
+          <div class="product-preview" aria-label="Bilzy interface preview">
+            <div class="card-dark-hd">
+              <div class="card-dark-top">
+                <span class="prod-hd-brand">
+                  <span class="prod-icon-tile">
+                    <img src="/assets/images/bilzy-icon.webp" alt="Bilzy icon" width="128" height="128" loading="lazy" decoding="async">
+                  </span>
+                  Bilzy Preview
+                </span>
+                <span class="card-dark-tag">DEV</span>
+              </div>
+            </div>
+
+            <div class="product-preview-body">
+              <div class="prod-tabs" role="tablist" aria-label="Bilzy preview modes">
+                <button class="prod-tab" type="button" role="tab" data-prod-tab="serumah" aria-controls="prod-panel-serumah" aria-selected="true">Shared Bills</button>
+                <button class="prod-tab" type="button" role="tab" data-prod-tab="owner" aria-controls="prod-panel-owner" aria-selected="false">Landlord Mode</button>
+              </div>
+
+              <div class="prod-panel is-active" id="prod-panel-serumah" role="tabpanel">
+                <div class="prod-summary">
+                  <div>
+                    <span class="prod-summary-lbl">Seksyen 7 Shared House</span>
+                    <span class="prod-summary-val">RM 428.00</span>
+                  </div>
+                  <span class="prod-summary-meta">4 Housemates</span>
+                </div>
+                <div class="prod-list">
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>TNB Electricity Bill</strong>
+                      <small>RM 164.00 split 4 ways</small>
+                    </div>
+                    <span class="prod-pill paid">RM 41.00 Paid</span>
+                  </div>
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>Unifi &amp; Water Bill</strong>
+                      <small>RM 168.00 with DuitNow QR</small>
+                    </div>
+                    <span class="prod-pill due">RM 42.00 Pending</span>
+                  </div>
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>Shared Groceries</strong>
+                      <small>RM 96.00 receipt uploaded</small>
+                    </div>
+                    <span class="prod-pill paid">RM 24.00 Paid</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="prod-panel" id="prod-panel-owner" role="tabpanel" hidden>
+                <div class="prod-summary">
+                  <div>
+                    <span class="prod-summary-lbl">Suite Kiara 3 Units</span>
+                    <span class="prod-summary-val">RM 3,450.00</span>
+                  </div>
+                  <span class="prod-summary-meta">8 Active Rooms</span>
+                </div>
+                <div class="prod-list">
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>Master Room · Aiman</strong>
+                      <small>Deposit RM 1,400 · Due 5th</small>
+                    </div>
+                    <span class="prod-pill paid">RM 700 Paid</span>
+                  </div>
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>Middle Room 1 · Farah</strong>
+                      <small>Auto arrears reminder active</small>
+                    </div>
+                    <span class="prod-pill due">RM 550 Overdue</span>
+                  </div>
+                  <div class="prod-row">
+                    <div class="prod-row-info">
+                      <strong>Digital Tenancy Agreement</strong>
+                      <small>12-month term stored neatly</small>
+                    </div>
+                    <span class="prod-pill">8 Valid Files</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="prod-preview-foot">
+                <span>UI Preview · Sample data</span>
+                <span>Under development</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="band sec-bg" id="faq">
       <div class="wrap-sm">
         <div class="sec-head">
@@ -1205,6 +1372,6 @@
     </div>
   </footer>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="/script.js?v=20261223-v5" defer></script>
+  <script src="/script.js?v=20261229-v6" defer></script>
 </body>
 </html>
