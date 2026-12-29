@@ -32,6 +32,20 @@
 
 *Note: All listed prices are starting estimates in MYR; final quotations are confirmed after reviewing the project brief.*
 
+## In-House Products
+
+### Bilzy (Under Development)
+
+- **Status**: Under Development (not yet publicly launched)
+- **Operator**: NI Studio Technology (SSM No. 202603296360)
+- **Platform & Stack**: Web Application built with Laravel, PHP, MySQL, DuitNow QR, and CHIP payment gateway
+- **Languages**: Bahasa Melayu & English
+- **Overview Links**: https://nistudio.my/#produk | https://nistudio.my/en/#produk
+- **Core Modes**:
+  1. **Shared Bills Mode (Mod Bil Serumah)**: Split TNB electricity, water, WiFi, and shared household expenses transparently with bill links and DuitNow QR straight to WhatsApp.
+  2. **Landlord Mode (Mod Owner Rumah Sewa)**: Room-by-room rental tracking, security deposit records, automatic due dates, arrears tracking, and digital tenancy agreement archives.
+- **Planned Tiers**: Free, Pro, and Business (launch dates and public URL to be announced).
+
 ## Full URL Index (24 Canonical Pages)
 
 - BM Home: https://nistudio.my/

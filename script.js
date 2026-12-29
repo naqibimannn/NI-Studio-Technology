@@ -56,7 +56,8 @@
       '.quote-left',
       '.pricing-card',
       '.portfolio-grid .proj-card',
-      '.product-card',
+      '.prod-intro',
+      '.prod-spec',
       '.faq-box .faq-item',
       '.support-grid .support-card',
       '.content-card',
@@ -343,25 +344,6 @@
           var match = filter === 'all' || cat === filter;
           item.hidden = !match;
           if (match) item.classList.add('is-visible');
-        });
-      });
-    });
-  }
-
-  /* Product preview tab switcher (Bilzy) */
-  var prodTabs = $$('[data-prod-tab]');
-  if (prodTabs.length) {
-    prodTabs.forEach(function (tab) {
-      tab.addEventListener('click', function () {
-        var target = tab.getAttribute('data-prod-tab');
-        var scope = tab.closest('.product-preview-body') || document;
-        prodTabs.forEach(function (t) {
-          t.setAttribute('aria-selected', String(t === tab));
-        });
-        $$('.prod-panel', scope).forEach(function (panel) {
-          var active = panel.id === 'prod-panel-' + target;
-          panel.classList.toggle('is-active', active);
-          panel.hidden = !active;
         });
       });
     });

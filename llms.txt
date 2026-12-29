@@ -32,6 +32,10 @@
 - [Penang Transportation Service (BM)](https://nistudio.my/projek/penang-transportation-service/) | [EN](https://nistudio.my/en/projects/penang-transportation-service/)
 - [Rehoboth Resources (M) Sdn. Bhd. (BM)](https://nistudio.my/projek/rehoboth-resources/) | [EN](https://nistudio.my/en/projects/rehoboth-resources/)
 
+## In-House Products (Under Development)
+
+- **Bilzy** (Under Development) — Shared house utility bill splitting (TNB, water, WiFi, DuitNow QR) and Malaysian room-rental management (room rent, security deposits, automatic due dates, arrears, digital tenancy agreements). Built in-house with Laravel and CHIP payment support. ([BM Overview](https://nistudio.my/#produk) | [EN Overview](https://nistudio.my/en/#produk))
+
 ## Verified Identity & Contact
 
 - **Legal Name**: NI Studio Technology (SSM No. 202603296360)
