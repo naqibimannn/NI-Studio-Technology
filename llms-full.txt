@@ -46,7 +46,7 @@
   2. **Landlord Mode (Mod Owner Rumah Sewa)**: Room-by-room rental tracking, security deposit records, automatic due dates, arrears tracking, and digital tenancy agreement archives.
 - **Planned Tiers**: Free, Pro, and Business (launch dates and public URL to be announced).
 
-## Full URL Index (24 Canonical Pages)
+## Full URL Index (26 Canonical Pages)
 
 - BM Home: https://nistudio.my/
 - EN Home: https://nistudio.my/en/
@@ -73,6 +73,8 @@
   - https://nistudio.my/en/projects/penang-transportation-service/
   - https://nistudio.my/projek/rehoboth-resources/
   - https://nistudio.my/en/projects/rehoboth-resources/
+  - https://nistudio.my/projek/nexaops-dashboard/
+  - https://nistudio.my/en/projects/nexaops-dashboard/
 - Local SEO (Selangor & KL):
   - https://nistudio.my/web-design-selangor/
   - https://nistudio.my/en/web-design-selangor/
@@ -87,31 +89,33 @@
 - SEO & Analytics: Google Search Console, Google Analytics
 - AI Assistants: ChatGPT, Claude, Google Gemini
 
-## Selected Portfolio (12 Projects)
+## Selected Portfolio (13 Projects)
 
 1. **Penang Transportation Service** (Transportation · Car Rental — Live Client) — https://penangtransportservice.com/
    A Penang car rental service website helping customers browse vehicle options and make bookings smoothly.
 2. **Rehoboth Resources (M) Sdn. Bhd.** (Corporate · Manpower — Live Client) — https://rrsbmanpower.com/
    An official corporate website providing workforce solutions, staffing services, and recruitment channels.
-3. **Lumina Mind & Wellness** (Healthcare · Mental Wellness — Concept) — https://ni-studio.github.io/Lumina-Mind-Wellness/
+3. **NexaOps — Sales & E-Commerce Dashboard** (Web System · Dashboard — Interactive Demo) — https://naqibimannn.github.io/nexaops-demo/ ([Case Study BM](https://nistudio.my/projek/nexaops-dashboard/) | [Case Study EN](https://nistudio.my/en/projects/nexaops-dashboard/))
+   An interactive sales, e-commerce, and business operations dashboard demo featuring live revenue analytics, product inventory catalog, customer CRM, Kanban order workflow, print-ready PDF invoices, CSV exports, Dark/Light mode, Ctrl+K quick search, and Admin/Staff RBAC preview. Built with React, Vite, Tailwind CSS, and Recharts; customizable into a full Laravel/MySQL production web system starting from RM 5,000.
+4. **Lumina Mind & Wellness** (Healthcare · Mental Wellness — Concept) — https://ni-studio.github.io/Lumina-Mind-Wellness/
    A user-friendly mental wellness platform featuring online therapy booking and an interactive self-check.
-4. **Halden & Reeve** (Corporate Website — Concept) — https://ni-studio.github.io/Halden-Reeve/
+5. **Halden & Reeve** (Corporate Website — Concept) — https://ni-studio.github.io/Halden-Reeve/
    A concept corporate website for a structural engineering firm showcasing services and leadership profiles.
-5. **RSVP – Danial & Aisyah** (Wedding · Digital Invitation — Concept) — https://ni-studio.github.io/RSVP/
+6. **RSVP – Danial & Aisyah** (Wedding · Digital Invitation — Concept) — https://ni-studio.github.io/RSVP/
    An interactive digital wedding invitation featuring an animated envelope reveal, live countdown, and RSVP form.
-6. **Rimbun Properties** (Real Estate · Property Portal — Concept) — https://ni-studio.github.io/MyProperties/
+7. **Rimbun Properties** (Real Estate · Property Portal — Concept) — https://ni-studio.github.io/MyProperties/
    A dynamic Malaysian property portal equipped with search filters, area guides, and buyer lead capture.
-7. **Mekar Bakeri** (Food & Beverage · Bakery — Concept) — https://ni-studio.github.io/Mekar-Bakeri/
+8. **Mekar Bakeri** (Food & Beverage · Bakery — Concept) — https://ni-studio.github.io/Mekar-Bakeri/
    A bakery brand website highlighting a digital menu, fresh Halal-certified product gallery, and brand heritage.
-8. **Klinik Denai Sihat** (Healthcare · Clinic — Concept) — https://ni-studio.github.io/Klinik-Denai-Sihat/
+9. **Klinik Denai Sihat** (Healthcare · Clinic — Concept) — https://ni-studio.github.io/Klinik-Denai-Sihat/
    A professional emerald-and-gold clinic website offering service details and direct WhatsApp appointment booking.
-9. **Tadika Ceria Kasih** (Education · Kindergarten — Concept) — https://ni-studio.github.io/Tadika-Ceria-Kasih/
+10. **Tadika Ceria Kasih** (Education · Kindergarten — Concept) — https://ni-studio.github.io/Tadika-Ceria-Kasih/
    A child-friendly kindergarten concept website featuring bilingual support and light and dark mode.
-10. **LANGKAH** (Fashion · E-commerce Concept — Concept) — https://ni-studio.github.io/Langkah/
+11. **LANGKAH** (Fashion · E-commerce Concept — Concept) — https://ni-studio.github.io/Langkah/
    A minimalist e-commerce concept website for a modern footwear brand with light and dark mode.
-11. **Teras Bina Sdn. Bhd.** (Corporate · Construction — Concept) — https://ni-studio.github.io/Teras-Bina-Sdn-Bhd/
+12. **Teras Bina Sdn. Bhd.** (Corporate · Construction — Concept) — https://ni-studio.github.io/Teras-Bina-Sdn-Bhd/
    A concept corporate website for a civil engineering and construction firm featuring project portfolios and testimonials.
-12. **WA Universiti** (Education · Higher Education — Concept) — https://ni-studio.github.io/WA-Universiti/
+13. **WA Universiti** (Education · Higher Education — Concept) — https://ni-studio.github.io/WA-Universiti/
    An interactive higher education concept website with an animated full-screen hero slider and academic programs.
 
 ## Frequently Asked Questions
@@ -139,3 +143,6 @@ Select a service in the quick estimator on our homepage or message us directly v
 
 ### Do you work with clients outside Selangor and Kuala Lumpur?
 Yes. Although based in Selangor, we collaborate smoothly online with businesses across Malaysia including Penang, Johor, Perak, Sabah, and Sarawak.
+
+### Can I preview an interactive admin dashboard before starting a custom web system project?
+Yes. NI Studio Technology provides the live **NexaOps — Sales & E-Commerce Dashboard** interactive demo at https://naqibimannn.github.io/nexaops-demo/ (case study: https://nistudio.my/en/projects/nexaops-dashboard/). Prospective clients can test revenue analytics, inventory, CRM, Kanban orders, printable PDF invoices, CSV exports, Dark Mode, and Admin/Staff RBAC directly in the browser. Custom database-backed web systems with Laravel, PHP, and MySQL start from RM 5,000.

@@ -27,10 +27,11 @@
 - [Web App PWA (BM)](https://nistudio.my/servis/web-app-pwa/) | [EN](https://nistudio.my/en/services/web-app-pwa/)
 - [Web System Website (BM)](https://nistudio.my/servis/sistem-web/) | [EN](https://nistudio.my/en/services/web-system/)
 
-## Live Client Case Studies
+## Live Client Case Studies & Interactive Demos
 
 - [Penang Transportation Service (BM)](https://nistudio.my/projek/penang-transportation-service/) | [EN](https://nistudio.my/en/projects/penang-transportation-service/)
 - [Rehoboth Resources (M) Sdn. Bhd. (BM)](https://nistudio.my/projek/rehoboth-resources/) | [EN](https://nistudio.my/en/projects/rehoboth-resources/)
+- [NexaOps — Sales & E-Commerce Dashboard Case Study (BM)](https://nistudio.my/projek/nexaops-dashboard/) | [EN](https://nistudio.my/en/projects/nexaops-dashboard/) | [Live Demo](https://naqibimannn.github.io/nexaops-demo/)
 
 ## In-House Products (Under Development)
 
